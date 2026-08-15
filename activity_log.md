@@ -4,3 +4,4 @@
 - `2026-08-06 14:03:06 +0530` — check rls tenant policy isolation
 - `2026-08-07 10:10:48 +0530` — polish documentation notes
 - `2026-08-07 12:21:02 +0530` — reorganize module structure
+- `2026-08-15 16:02:57 +0530` — simplify config handling
