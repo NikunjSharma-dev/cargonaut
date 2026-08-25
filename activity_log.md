@@ -6,3 +6,4 @@
 - `2026-08-07 12:21:02 +0530` — reorganize module structure
 - `2026-08-15 16:02:57 +0530` — simplify config handling
 - `2026-08-15 16:11:52 +0530` — adjust react svg fleet map markers
+- `2026-08-25 18:40:21 +0530` — misc updates
