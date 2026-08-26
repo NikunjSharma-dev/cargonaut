@@ -8,3 +8,4 @@
 - `2026-08-15 16:11:52 +0530` — adjust react svg fleet map markers
 - `2026-08-25 18:40:21 +0530` — misc updates
 - `2026-08-26 16:28:16 +0530` — refactor helper logic
+- `2026-08-26 16:50:31 +0530` — update todo checklist
