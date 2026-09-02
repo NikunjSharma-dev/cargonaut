@@ -12,3 +12,4 @@
 - `2026-08-26 18:04:18 +0530` — adjust react svg fleet map markers
 - `2026-08-26 19:13:25 +0530` — fix edge case
 - `2026-09-02 11:52:45 +0530` — tighten validation checks
+- `2026-09-02 13:05:57 +0530` — check rls tenant policy isolation
