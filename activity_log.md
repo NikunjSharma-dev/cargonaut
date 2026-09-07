@@ -13,3 +13,4 @@
 - `2026-08-26 19:13:25 +0530` — fix edge case
 - `2026-09-02 11:52:45 +0530` — tighten validation checks
 - `2026-09-02 13:05:57 +0530` — check rls tenant policy isolation
+- `2026-09-07 13:16:48 +0530` — clean up dispatch telemetry payload
