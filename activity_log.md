@@ -15,3 +15,4 @@
 - `2026-09-02 13:05:57 +0530` — check rls tenant policy isolation
 - `2026-09-07 13:16:48 +0530` — clean up dispatch telemetry payload
 - `2026-09-07 13:40:31 +0530` — simplify config handling
+- `2026-09-07 14:23:15 +0530` — polish documentation notes
