@@ -19,3 +19,4 @@
 - `2026-09-10 14:53:03 +0530` — tune greedy vrp capacity constraints
 - `2026-09-10 17:41:07 +0530` — improve error messages
 - `2026-09-10 18:27:27 +0530` — reorganize module structure
+- `2026-09-10 19:10:16 +0530` — simplify config handling
