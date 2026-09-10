@@ -16,3 +16,4 @@
 - `2026-09-07 13:16:48 +0530` — clean up dispatch telemetry payload
 - `2026-09-07 13:40:31 +0530` — simplify config handling
 - `2026-09-07 14:23:15 +0530` — polish documentation notes
+- `2026-09-10 14:53:03 +0530` — tune greedy vrp capacity constraints
