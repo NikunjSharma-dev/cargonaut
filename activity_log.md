@@ -20,3 +20,4 @@
 - `2026-09-10 17:41:07 +0530` — improve error messages
 - `2026-09-10 18:27:27 +0530` — reorganize module structure
 - `2026-09-10 19:10:16 +0530` — simplify config handling
+- `2026-09-10 20:32:41 +0530` — update jwt token expiry validation
