@@ -27,3 +27,4 @@
 - `2026-09-11 13:07:40 +0530` — clean up dispatch telemetry payload
 - `2026-09-11 14:31:37 +0530` — adjust react svg fleet map markers
 - `2026-09-11 14:36:07 +0530` — update todo checklist
+- `2026-09-11 15:11:07 +0530` — adjust react svg fleet map markers
