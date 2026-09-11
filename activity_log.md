@@ -23,3 +23,4 @@
 - `2026-09-10 20:32:41 +0530` — update jwt token expiry validation
 - `2026-09-11 10:54:32 +0530` — clean up dispatch telemetry payload
 - `2026-09-11 11:34:28 +0530` — refine postgis geofence polygon check
+- `2026-09-11 12:55:48 +0530` — check rls tenant policy isolation
