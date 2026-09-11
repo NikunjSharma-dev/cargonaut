@@ -31,3 +31,4 @@
 - `2026-09-11 16:14:42 +0530` — adjust logging output
 - `2026-09-11 17:31:16 +0530` — simplify config handling
 - `2026-09-11 18:58:02 +0530` — refine postgis geofence polygon check
+- `2026-09-11 19:35:18 +0530` — add benchmark notes
