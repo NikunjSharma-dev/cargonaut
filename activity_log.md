@@ -26,3 +26,4 @@
 - `2026-09-11 12:55:48 +0530` — check rls tenant policy isolation
 - `2026-09-11 13:07:40 +0530` — clean up dispatch telemetry payload
 - `2026-09-11 14:31:37 +0530` — adjust react svg fleet map markers
+- `2026-09-11 14:36:07 +0530` — update todo checklist
