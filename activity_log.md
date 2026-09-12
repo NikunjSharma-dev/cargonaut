@@ -35,3 +35,4 @@
 - `2026-09-12 12:20:25 +0530` — reorganize module structure
 - `2026-09-12 12:35:55 +0530` — tune greedy vrp capacity constraints
 - `2026-09-12 13:46:18 +0530` — add benchmark notes
+- `2026-09-12 14:54:11 +0530` — update todo checklist
