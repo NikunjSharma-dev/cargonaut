@@ -37,3 +37,4 @@
 - `2026-09-12 13:46:18 +0530` — add benchmark notes
 - `2026-09-12 14:54:11 +0530` — update todo checklist
 - `2026-09-12 15:03:45 +0530` — polish documentation notes
+- `2026-09-12 15:45:14 +0530` — tune greedy vrp capacity constraints
