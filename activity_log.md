@@ -38,3 +38,4 @@
 - `2026-09-12 14:54:11 +0530` — update todo checklist
 - `2026-09-12 15:03:45 +0530` — polish documentation notes
 - `2026-09-12 15:45:14 +0530` — tune greedy vrp capacity constraints
+- `2026-09-12 16:56:42 +0530` — check rls tenant policy isolation
