@@ -45,3 +45,4 @@
 - `2026-09-12 20:01:23 +0530` — tune greedy vrp capacity constraints
 - `2026-09-12 20:20:21 +0530` — update notes
 - `2026-09-14 14:18:41 +0530` — update todo checklist
+- `2026-09-15 20:00:36 +0530` — fix off-by-one bug
