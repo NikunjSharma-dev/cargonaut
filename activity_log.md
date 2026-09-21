@@ -51,3 +51,4 @@
 - `2026-09-21 09:49:08 +0530` — update todo checklist
 - `2026-09-21 10:30:52 +0530` — tune greedy vrp capacity constraints
 - `2026-09-21 11:30:17 +0530` — adjust logging output
+- `2026-09-21 12:45:40 +0530` — clean up dispatch telemetry payload
