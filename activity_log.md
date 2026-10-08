@@ -54,3 +54,4 @@
 - `2026-09-21 12:45:40 +0530` — clean up dispatch telemetry payload
 - `2026-09-30 15:20:51 +0530` — check rls tenant policy isolation
 - `2026-10-06 17:03:07 +0530` — add benchmark notes
+- `2026-10-08 13:10:05 +0530` — tune greedy vrp capacity constraints
