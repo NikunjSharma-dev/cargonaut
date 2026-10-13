@@ -61,3 +61,4 @@
 - `2026-10-13 11:15:16 +0530` — improve error messages
 - `2026-10-13 11:51:33 +0530` — minor cleanup
 - `2026-10-13 13:18:30 +0530` — check rls tenant policy isolation
+- `2026-10-13 15:10:39 +0530` — clean up formatting
