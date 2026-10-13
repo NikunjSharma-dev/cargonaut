@@ -57,3 +57,4 @@
 - `2026-10-08 13:10:05 +0530` — tune greedy vrp capacity constraints
 - `2026-10-08 13:31:26 +0530` — check rls tenant policy isolation
 - `2026-10-08 15:06:31 +0530` — simplify config handling
+- `2026-10-13 10:09:01 +0530` — polish documentation notes
