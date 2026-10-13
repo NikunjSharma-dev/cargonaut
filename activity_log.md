@@ -59,3 +59,4 @@
 - `2026-10-08 15:06:31 +0530` — simplify config handling
 - `2026-10-13 10:09:01 +0530` — polish documentation notes
 - `2026-10-13 11:15:16 +0530` — improve error messages
+- `2026-10-13 11:51:33 +0530` — minor cleanup
