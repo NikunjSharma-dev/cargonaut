@@ -65,3 +65,4 @@
 - `2026-10-13 16:14:48 +0530` — simplify config handling
 - `2026-10-13 17:37:33 +0530` — minor cleanup
 - `2026-10-13 18:40:27 +0530` — adjust react svg fleet map markers
+- `2026-10-13 18:53:44 +0530` — minor cleanup
