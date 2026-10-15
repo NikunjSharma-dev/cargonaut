@@ -70,3 +70,4 @@
 - `2026-10-14 12:14:01 +0530` — misc updates
 - `2026-10-14 13:40:28 +0530` — tighten validation checks
 - `2026-10-15 16:32:01 +0530` — check rls tenant policy isolation
+- `2026-10-15 16:46:52 +0530` — refine postgis geofence polygon check
