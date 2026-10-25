@@ -79,3 +79,4 @@
 - `2026-10-25 15:35:46 +0530` — clean up dispatch telemetry payload
 - `2026-10-25 15:55:22 +0530` — check rls tenant policy isolation
 - `2026-10-25 16:06:27 +0530` — fix off-by-one bug
+- `2026-10-25 17:18:56 +0530` — adjust logging output
