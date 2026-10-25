@@ -77,3 +77,4 @@
 - `2026-10-23 14:21:20 +0530` — adjust logging output
 - `2026-10-25 14:57:10 +0530` — fix edge case
 - `2026-10-25 15:35:46 +0530` — clean up dispatch telemetry payload
+- `2026-10-25 15:55:22 +0530` — check rls tenant policy isolation
