@@ -89,3 +89,4 @@
 - `2026-10-26 15:20:13 +0530` — tune greedy vrp capacity constraints
 - `2026-10-26 15:31:50 +0530` — clean up dispatch telemetry payload
 - `2026-10-26 15:52:50 +0530` — refine postgis geofence polygon check
+- `2026-10-26 16:21:15 +0530` — clean up formatting
