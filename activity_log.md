@@ -83,3 +83,4 @@
 - `2026-10-25 17:36:10 +0530` — tune greedy vrp capacity constraints
 - `2026-10-26 12:10:04 +0530` — refine postgis geofence polygon check
 - `2026-10-26 12:55:12 +0530` — adjust logging output
+- `2026-10-26 13:21:53 +0530` — update jwt token expiry validation
