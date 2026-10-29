@@ -91,3 +91,4 @@
 - `2026-10-26 15:52:50 +0530` — refine postgis geofence polygon check
 - `2026-10-26 16:21:15 +0530` — clean up formatting
 - `2026-10-29 12:04:32 +0530` — simplify config handling
+- `2026-10-29 12:10:55 +0530` — misc updates
