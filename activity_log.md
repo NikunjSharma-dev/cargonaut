@@ -95,3 +95,4 @@
 - `2026-10-29 13:21:26 +0530` — adjust logging output
 - `2026-10-29 13:44:52 +0530` — tune greedy vrp capacity constraints
 - `2026-10-29 15:03:28 +0530` — adjust react svg fleet map markers
+- `2026-10-29 15:39:12 +0530` — update jwt token expiry validation
