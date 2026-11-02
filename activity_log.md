@@ -98,3 +98,4 @@
 - `2026-10-29 15:39:12 +0530` — update jwt token expiry validation
 - `2026-10-29 16:09:28 +0530` — update notes
 - `2026-10-29 17:24:16 +0530` — reorganize module structure
+- `2026-11-02 10:29:07 +0530` — tighten validation checks
