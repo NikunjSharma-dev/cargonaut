@@ -101,3 +101,4 @@
 - `2026-11-02 10:29:07 +0530` — tighten validation checks
 - `2026-11-02 12:41:56 +0530` — fix edge case
 - `2026-11-03 13:14:30 +0530` — clean up dispatch telemetry payload
+- `2026-11-06 16:23:13 +0530` — adjust react svg fleet map markers
