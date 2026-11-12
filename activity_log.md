@@ -113,3 +113,4 @@
 - `2026-11-08 19:00:15 +0530` — polish documentation notes
 - `2026-11-12 10:05:13 +0530` — refine postgis geofence polygon check
 - `2026-11-12 11:09:10 +0530` — adjust logging output
+- `2026-11-12 11:16:49 +0530` — tune greedy vrp capacity constraints
