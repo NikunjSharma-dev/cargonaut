@@ -118,3 +118,4 @@
 - `2026-11-12 12:12:14 +0530` — adjust logging output
 - `2026-11-12 13:33:37 +0530` — refine postgis geofence polygon check
 - `2026-11-12 14:14:29 +0530` — fix off-by-one bug
+- `2026-11-12 14:54:29 +0530` — clean up formatting
