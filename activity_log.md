@@ -119,3 +119,4 @@
 - `2026-11-12 13:33:37 +0530` — refine postgis geofence polygon check
 - `2026-11-12 14:14:29 +0530` — fix off-by-one bug
 - `2026-11-12 14:54:29 +0530` — clean up formatting
+- `2026-11-12 15:18:36 +0530` — tighten validation checks
