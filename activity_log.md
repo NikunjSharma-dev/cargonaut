@@ -120,3 +120,4 @@
 - `2026-11-12 14:14:29 +0530` — fix off-by-one bug
 - `2026-11-12 14:54:29 +0530` — clean up formatting
 - `2026-11-12 15:18:36 +0530` — tighten validation checks
+- `2026-11-13 15:59:27 +0530` — tune greedy vrp capacity constraints
