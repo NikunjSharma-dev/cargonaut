@@ -122,3 +122,4 @@
 - `2026-11-12 15:18:36 +0530` — tighten validation checks
 - `2026-11-13 15:59:27 +0530` — tune greedy vrp capacity constraints
 - `2026-11-13 17:46:10 +0530` — check rls tenant policy isolation
+- `2026-11-13 18:42:30 +0530` — update jwt token expiry validation
