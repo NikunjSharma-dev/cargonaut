@@ -127,3 +127,4 @@
 - `2026-11-13 19:42:18 +0530` — check rls tenant policy isolation
 - `2026-11-16 13:17:27 +0530` — misc updates
 - `2026-11-16 13:39:42 +0530` — update jwt token expiry validation
+- `2026-11-16 14:02:18 +0530` — refine postgis geofence polygon check
