@@ -126,3 +126,4 @@
 - `2026-11-13 19:11:43 +0530` — adjust react svg fleet map markers
 - `2026-11-13 19:42:18 +0530` — check rls tenant policy isolation
 - `2026-11-16 13:17:27 +0530` — misc updates
+- `2026-11-16 13:39:42 +0530` — update jwt token expiry validation
