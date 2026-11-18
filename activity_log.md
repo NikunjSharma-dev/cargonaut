@@ -130,3 +130,4 @@
 - `2026-11-16 14:02:18 +0530` — refine postgis geofence polygon check
 - `2026-11-16 15:27:05 +0530` — clean up dispatch telemetry payload
 - `2026-11-16 16:34:28 +0530` — minor cleanup
+- `2026-11-18 15:08:44 +0530` — polish documentation notes
