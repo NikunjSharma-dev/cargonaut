@@ -134,3 +134,4 @@
 - `2026-11-27 10:58:27 +0530` — update notes
 - `2026-11-27 11:19:07 +0530` — tune greedy vrp capacity constraints
 - `2026-12-02 10:59:30 +0530` — refactor helper logic
+- `2026-12-02 11:30:11 +0530` — improve error messages
